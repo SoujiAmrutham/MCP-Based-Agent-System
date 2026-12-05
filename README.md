@@ -53,3 +53,13 @@ The endpoint implements MCP JSON-RPC `initialize`, `tools/list`, `tools/call`, a
 ## Threat model
 
 See [THREAT_MODEL.md](THREAT_MODEL.md) for trust boundaries, data flows, risks, mitigations, and residual limitations. This is a teaching implementation, not a production authorization or transport stack.
+
+## Security assessment artifacts
+
+This repository also contains a decision-focused review package for the lab system:
+
+- [Architecture decision record](ADR.md): principals, boundaries, data classes, and the key security decisions.
+- [STRIDE threat model](STRIDE.md): threats across all six STRIDE categories with mitigations and owners.
+- [Governance policy matrix](POLICY_MATRIX.md): enforceable rules, decision points, and failure behavior.
+- [Incident response runbook](INCIDENT_RESPONSE.md): containment and recovery steps for prompt injection or tool poisoning.
+- [Monitoring and alerts](MONITORING.md): signals and alert thresholds for the three highest risks.
